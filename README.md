@@ -28,7 +28,7 @@ This list is maintained by Ken (Kennily), the developer of Deerly – Baby Track
 
 - [PiyoLog: Shared Baby Tracker](https://apps.apple.com/us/app/id1252857347) - Suits parents who like a Japanese-style interface with real-time sharing between partners and a babysitter companion app.
 - [Baby Connect: Newborn Tracker](https://apps.apple.com/us/app/id326574411) - Cross-platform tracker that also runs in a web browser for sharing with nannies and daycare; saving entries needs a subscription after the free trial.
-- [Deerly – Baby Tracker & Log](https://apps.apple.com/us/app/id6802015210) - Suits families who want voice logging and free real-time family logging, plus Home Screen widgets and an Apple Watch nursing timer; English and Traditional Chinese only. (ours) [Guide](https://apps.kennily.app/guides/deerly.html) [Google Play](https://play.google.com/store/apps/details?id=com.kennily.deerly.app&referrer=utm_source%3Dawesome%26utm_medium%3Dsite%26utm_campaign%3Dxp_awesome_awesome-baby-tracki_en_202611)
+- [Deerly – Baby Tracker & Log](https://apps.apple.com/us/app/id6802015210) - Suits families who want voice logging and free real-time family logging, plus Home Screen widgets and an Apple Watch nursing timer; English and Traditional Chinese only. (ours) [Guide](https://apps.kennily.app/guides/deerly.html) [Google Play](https://play.google.com/store/apps/details?id=com.kennily.deerly.app&referrer=utm_source%3Dawesome%26utm_medium%3Dsite%26utm_campaign%3Dxp_awesome_awesome-baby-tracki_en_202612)
 
 ## Growth, milestones & memories
 
