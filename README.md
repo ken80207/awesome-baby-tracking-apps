@@ -53,5 +53,7 @@ Suggestions are welcome by issue or pull request. Include the App Store link and
 
 ## Related lists
 
+- [Awesome Couple Apps](https://github.com/ken80207/awesome-couple-apps)
+- [Awesome Pet Care Apps](https://github.com/ken80207/awesome-pet-care-apps)
 - [Awesome Price Tracking Apps](https://github.com/ken80207/awesome-price-tracking-apps)
 - [Kennily App Guide](https://apps.kennily.app/)
